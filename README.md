@@ -1,1 +1,0 @@
-# Rijan.Graphic
